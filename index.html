@@ -151,17 +151,107 @@ border-radius:10px;
 font-weight:600;
 }
 
-.timeline{
-max-width:1000px;
-margin:auto;
+.rev-sub{
+max-width:850px;
+margin:-25px auto 40px;
+text-align:center;
+color:#cbd5e1;
+line-height:1.7;
 }
 
-.step{
+.draft-grid{
+max-width:1000px;
+margin:0 auto 45px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:24px;
+}
+
+.draft-box{
 background:#1e293b;
-padding:25px;
+padding:28px;
+border-radius:14px;
+border:1px solid rgba(148,163,184,.25);
+}
+
+.draft-box.revised{
+border-color:#38bdf8;
+}
+
+.draft-box h3{
+font-size:1.3rem;
+margin-bottom:8px;
+color:white;
+}
+
+.draft-box p{
+color:#cbd5e1;
 margin-bottom:20px;
-border-left:5px solid #38bdf8;
-border-radius:0 15px 15px 0;
+line-height:1.6;
+}
+
+.draft-btn{
+display:inline-block;
+padding:10px 22px;
+border-radius:999px;
+font-weight:600;
+text-decoration:none;
+border:1px solid #38bdf8;
+color:#38bdf8;
+}
+
+.draft-box.revised .draft-btn{
+background:#38bdf8;
+color:#0f172a;
+}
+
+.rev-details{
+max-width:1000px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:40px;
+}
+
+.rev-col h3{
+font-size:1.4rem;
+margin-bottom:14px;
+color:white;
+}
+
+.rev-col ul{
+margin-left:20px;
+margin-bottom:20px;
+color:#cbd5e1;
+line-height:1.8;
+}
+
+.rev-col li{
+margin-bottom:8px;
+}
+
+.rev-col > p{
+color:#cbd5e1;
+line-height:1.75;
+margin-bottom:16px;
+}
+
+.compare-box{
+border-left:3px solid #38bdf8;
+padding-left:16px;
+margin-bottom:16px;
+}
+
+.compare-label{
+font-size:0.9rem;
+color:#38bdf8;
+font-weight:600;
+margin-bottom:4px;
+}
+
+.compare-box p{
+color:#e2e8f0;
+line-height:1.7;
 }
 
 .footer{
@@ -296,46 +386,68 @@ Read Essay
 </section>
 
 <section id="revision">
-
 <h2 class="section-title">Revision Project</h2>
 
-<div class="timeline">
-
-<div class="step">
-
-<h3>Selected Essay</h3>
-
-<p>
-It All Started With a Toy Car
+<p class="rev-sub">
+I revised my personal narrative, <em>"It All Started With a Toy Car,"</em> focusing on body paragraph structure and unity (Global) alongside clarity and concision (Local).
 </p>
 
+<div class="draft-grid">
+<div class="draft-box">
+<h3>Original draft</h3>
+<p>The personal narrative before global and local revisions.</p>
+<a href="toy-car-original.html" class="draft-btn">Open original</a>
 </div>
 
-<div class="step">
+<div class="draft-box revised">
+<h3>Revised draft</h3>
+<p>The essay condensed from nine paragraphs into six tighter, more unified paragraphs.</p>
+<a href="toy-car.html" class="draft-btn">Open revised</a>
+</div>
+</div>
 
-<h3>Global Writing Concern</h3>
+<div class="rev-details">
+<div class="rev-col">
+<h3>Global: Body Paragraph Structure, Organization, and Unity</h3>
+<ul>
+<li>Condensed nine paragraphs into six focused paragraphs with stronger topic unity</li>
+<li>Merged car sketches, EVs, and alternative-energy research into one cohesive automotive section</li>
+<li>Built a clearer progression from childhood curiosity to high school growth and HBKU</li>
+</ul>
 
 <p>
-Organization and unity. The revised version improves
-flow between childhood experiences, academic interests,
-and future engineering goals.
+Combining overlapping ideas into unified paragraphs removes repetition and keeps every section tied to my path toward mechanical engineering.
 </p>
 
+<div class="compare-box">
+<div class="compare-label">Focus</div>
+<p>Grouping related ideas together so each paragraph has one clear purpose from start to finish.</p>
+</div>
 </div>
 
-<div class="step">
-
-<h3>Local Writing Concern</h3>
+<div class="rev-col">
+<h3>Local: Clarity and Concision</h3>
+<ul>
+<li>Clarity and concision (cutting wordy phrases)</li>
+<li>Tightening sentence structure for smoother flow</li>
+<li>Removing repetitive phrasing while keeping personal voice</li>
+</ul>
 
 <p>
-Clarity and conciseness. Repetitive wording was removed,
-sentence structure improved, and ideas communicated more clearly.
+Cutting filler phrases like "in order to" and "all because of" makes the writing more direct without losing meaning.
 </p>
 
+<div class="compare-box">
+<div class="compare-label">Before</div>
+<p>Later on, I felt a sense of satisfaction which sparked my curiosity to learn about how things worked, how they were built and why it mattered, all because of a simple toy.</p>
 </div>
 
+<div class="compare-box">
+<div class="compare-label">After</div>
+<p>When I finally got it working, that relief sparked a curiosity about how things are built and why they work.</p>
 </div>
-
+</div>
+</div>
 </section>
 
 <section id="transformation">
