@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faisal Hajjar | ePortfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:#0f172a;
+color:white;
+overflow-x:hidden;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(15,23,42,.85);
+backdrop-filter:blur(12px);
+z-index:1000;
+}
+
+.logo{
+font-size:1.4rem;
+font-weight:700;
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-weight:500;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:0 20px;
+background:
+linear-gradient(rgba(15,23,42,.85),rgba(15,23,42,.95)),
+url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content{
+max-width:900px;
+}
+
+.hero h1{
+font-size:4.5rem;
+font-weight:800;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:1.2rem;
+color:#cbd5e1;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:#38bdf8;
+color:#0f172a;
+font-weight:700;
+text-decoration:none;
+border-radius:50px;
+}
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+font-size:2.8rem;
+text-align:center;
+margin-bottom:50px;
+}
+
+.about{
+max-width:900px;
+margin:auto;
+text-align:center;
+line-height:1.9;
+color:#cbd5e1;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+}
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:20px;
+transition:.3s;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#38bdf8;
+}
+
+.card p{
+line-height:1.8;
+color:#cbd5e1;
+}
+
+.card a{
+display:inline-block;
+margin-top:20px;
+text-decoration:none;
+padding:10px 18px;
+background:#38bdf8;
+color:#0f172a;
+border-radius:10px;
+font-weight:600;
+}
+
+.timeline{
+max-width:1000px;
+margin:auto;
+}
+
+.step{
+background:#1e293b;
+padding:25px;
+margin-bottom:20px;
+border-left:5px solid #38bdf8;
+border-radius:0 15px 15px 0;
+}
+
+.footer{
+text-align:center;
+padding:60px;
+border-top:1px solid rgba(255,255,255,.08);
+color:#94a3b8;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.8rem;
+}
+
+nav ul{
+display:none;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Faisal Hajjar</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#papers">Papers</a></li>
+<li><a href="#revision">Revision</a></li>
+<li><a href="#transformation">Transformation</a></li>
+<li><a href="#reflection">Reflection</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Faisal Hajjar</h1>
+
+<p>
+Aspiring Mechanical Engineer • Writer • Researcher
+</p>
+
+<p style="margin-top:20px">
+From rebuilding toy cars as a child to exploring philosophy,
+artificial intelligence, and engineering through academic writing,
+this portfolio highlights my growth as both a student and future engineer.
+</p>
+
+<a href="#papers" class="btn">
+Explore Portfolio
+</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="about">
+
+<p>
+My name is Faisal Hajjar. Throughout this semester I have developed
+my writing skills through personal reflection, literary analysis,
+and academic research. This portfolio represents the journey that
+helped strengthen my communication, critical thinking, and research
+abilities while preparing me for a future in Mechanical Engineering.
+</p>
+
+</div>
+
+</section>
+
+<section id="papers">
+
+<h2 class="section-title">Featured Writing</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>🚗 It All Started With a Toy Car</h3>
+
+<p>
+A personal narrative exploring how a broken toy car sparked
+my passion for mathematics, engineering, and automotive design.
+</p>
+
+<a href="toy-car.html">
+Read Essay
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>⚔️ Eren Yeager and the Question of Free Will</h3>
+
+<p>
+A literary analysis examining fate, freedom,
+and responsibility in Attack on Titan.
+</p>
+
+<a href="eren-yeager.html">
+Read Essay
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>🤖 The Impact of Artificial Intelligence on Student Learning</h3>
+
+<p>
+A research paper discussing the benefits,
+risks, and ethical challenges of AI in education.
+</p>
+
+<a href="ai-education.html">
+Read Essay
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="revision">
+
+<h2 class="section-title">Revision Project</h2>
+
+<div class="timeline">
+
+<div class="step">
+
+<h3>Selected Essay</h3>
+
+<p>
+It All Started With a Toy Car
+</p>
+
+</div>
+
+<div class="step">
+
+<h3>Global Writing Concern</h3>
+
+<p>
+Organization and unity. The revised version improves
+flow between childhood experiences, academic interests,
+and future engineering goals.
+</p>
+
+</div>
+
+<div class="step">
+
+<h3>Local Writing Concern</h3>
+
+<p>
+Clarity and conciseness. Repetitive wording was removed,
+sentence structure improved, and ideas communicated more clearly.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="transformation">
+
+<h2 class="section-title">Transformation Project</h2>
+
+<div class="card">
+
+<h3>From Toy Cars to Mechanical Engineering</h3>
+
+<p>
+This project transforms my personal narrative into a visual journey
+showing how curiosity, mathematics, engineering, and perseverance
+shaped my future goals.
+</p>
+
+<br>
+
+<p>
+
+🚗 Toy Car Discovery<br><br>
+
+➜ Numbers & Mathematics<br><br>
+
+➜ Sports Cars & Aerodynamics<br><br>
+
+➜ High School Challenges<br><br>
+
+➜ HBKU Goals<br><br>
+
+➜ Future Mechanical Engineer
+
+</p>
+
+</div>
+
+</section>
+
+<section id="reflection">
+
+<h2 class="section-title">Reflective Cover Letter</h2>
+
+<div class="card">
+
+<p>
+
+Throughout this semester, I developed as a writer by improving
+my ability to organize ideas, support arguments with evidence,
+and communicate effectively with different audiences.
+
+For my revision project, I selected "It All Started With a Toy Car"
+because it best reflects my personal growth and future aspirations.
+My revisions focused on improving organization, transitions,
+and overall clarity while preserving the original message.
+
+For my transformation project, I adapted the essay into a visual
+format that highlights the major milestones of my journey toward
+Mechanical Engineering. This required condensing information while
+maintaining the essay's core themes and purpose.
+
+Overall, this portfolio demonstrates my progress as a writer,
+researcher, and future engineer while showcasing the learning
+experiences that have shaped my academic goals.
+
+</p>
+
+</div>
+
+</section>
+
+<div class="footer">
+
+<h3>Faisal Hajjar</h3>
+
+<p>
+Composition & Rhetoric ePortfolio
+</p>
+
+</div>
+
+</body>
+</html>
